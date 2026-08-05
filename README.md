@@ -81,4 +81,4 @@ PyAutoGUIのFailSafe機能により、マウスを画面の隅に移動するこ
 
 ## License
 
-License not specified yet.
+MIT
