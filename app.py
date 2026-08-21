@@ -17,7 +17,7 @@ class ImageViewer(QDialog):
         self.setWindowTitle("スクリーンショット表示")
         self.resize(800, 600)
 
-        # スクロールエリアを準備
+        # スクロールエリアを準備.
         self.scroll = QScrollArea(self)
         self.scroll.setWidgetResizable(True)
 
