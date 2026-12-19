@@ -2,7 +2,7 @@
 
 def play(events_path):
     pyautogui.FAILSAFE = True
-    pyautogui.PAUSE = 0   # ← ここで待ち時間をゼロにする
+    pyautogui.PAUSE = 0   # ← ここで待ち時間をゼロに
     with open(events_path, "r", encoding="utf-8") as f:
         events = json.load(f)
 
