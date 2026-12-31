@@ -14,7 +14,7 @@ class ImageViewer(QDialog):
     """スクリーンショットビューア（原寸表示＋スクロール＋ホイールズーム）"""
     def __init__(self, image_path):
         super().__init__()
-        self.setWindowTitle("スクリーンショット表示")
+        self.setWindowTitle("スクリーンショット表示.")
         self.resize(800, 600)
 
         # スクロールエリアを準備.
